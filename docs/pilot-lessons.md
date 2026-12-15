@@ -63,6 +63,12 @@ The dark asphalt initially had much weaker chip detail than the repair strip. St
 
 The [portable ground workflow](paving.md) implements the reusable single-frame steps. The full airport atlas layout, survey records and camera locations stay with the project. The 0.5.6 inspection used Blender previews of staged sources. It established no new simulator result.
 
+## Audit night lighting against the actual fixtures
+
+The CYPK review reported displaced emitters at buildings and poles. The preview exporter selected fixtures by object names and lens materials, then grouped some twin heads by the sign of a local coordinate. That assumes a pivot between the heads and a predictable local axis. A successful count can still hide a missed wall fixture, two swapped heads or an offset introduced during placement. The precise cause in the mounted build remains unconfirmed.
+
+Carry a named point and aim per optical head through the full placement transform. Compare independently read-back emitter coordinates with the evaluated lens on the integrated model. For the [fixture audit](../.agents/skills/arcus-lighting/SKILL.md), include both sides of rotated buildings, multiple heads on a pole and the boundary between export cells. Verify the lit result at night in the simulator.
+
 ## 4. Inspect the exported model
 
 * Keep material masters independent. Preserve shader UVs and make a separate padded bake UV on a copy. Check overlap, tiny faces, mirrored transforms and missing images. Follow the correct [material packing path](materials.md) for each target. Test normal direction with a known raised feature.

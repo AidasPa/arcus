@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Night lighting"
+  short_description: "Align emitters to fixtures and check them in MSFS"
+  default_prompt: "Use $arcus-lighting to audit every light head against its exported emitter and compare day and night views."

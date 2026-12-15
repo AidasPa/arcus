@@ -13,4 +13,6 @@ Read the project's survey notes. Record source IDs, capture dates, projection, u
 4. Estimate roof levels from interior returns relative to nearby ground. Exclude trees, vents and edge spill. Split distinct roof planes. Record sample counts, spread and obscured areas. Eaves can overhang the wall footprint. Preserve independent grade samples at ramps, raised pads and doors.
 5. Round-trip an asymmetric feature such as a side entrance through the placement transform. Check the side it lands on as well as its distance from the anchor.
 
+For structures, follow the [height checks](../../../docs/modeling.md#verify-building-heights). Compare grade, slab, eaves and ridges per roof plane across the requested area.
+
 Return the reusable frame, control overlay, residuals, dated layers and unresolved discrepancies in the airport project. Mark dimensions measured, inferred or invented with evidence and uncertainty. See [survey checks](../../../docs/toolbox.md#survey-and-views) for the optional helpers.

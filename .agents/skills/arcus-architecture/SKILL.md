@@ -5,6 +5,8 @@ description: Reconstruct or correct airport buildings in Blender from footprints
 
 ## Read the building
 
+Inventory all structures in scope, including annexes and service buildings. Match footprint IDs to scene objects and track roof and elevation coverage independently. Use the [height workflow](../../../docs/modeling.md#verify-building-heights) to verify the blockout, then inspect the assembled model against independent views.
+
 Start with the local frame, target date, artist file and coverage by face. Use [reference research](../arcus-references/SKILL.md) for missing views. Ask for a specific angle or known length if it would settle a disputed dimension. Use the [modeling guide](../../../docs/modeling.md) for the available evidence.
 
 Draw a quick plan with a fixed corner, axes and named elevations. For each wall, record distance along it from a named corner and height above grade. List bays, recesses, canopies, sill and head heights, roof breaks and the evidence for each. Record measured, inferred and invented values separately. A solid placeholder can close an unseen wall. Keep its openings unknown.

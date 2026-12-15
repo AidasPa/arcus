@@ -1,11 +1,11 @@
 ---
 name: arcus-site
-description: Place and check airport surroundings, fences, gates, curbs, paths, lights, tie-downs, fuel areas, vehicles and vegetation. Use for night lighting, duplicate approach lights, floating objects and broken site connections.
+description: Place and check airport surroundings, fences, gates, curbs, paths, lights, tie-downs, fuel areas, vehicles and vegetation. Use for landside and perimeter design, terrain contact, floating objects and broken site connections.
 ---
 
 ## Follow a real route
 
-Choose a short route visible in dated evidence, such as road to gate to parking stand. Pair an overhead trace with permitted eye-level views. Record each object's footprint, facing, support and evidence ID. Separate fixed equipment from parked vehicles and other transient objects. Ask for a missing reverse view if it changes the layout. Retain documented empty areas.
+Map the routes and areas in scope. Follow each connection from the public road through the gate to the apron, including side paths, drainage, parking and service compounds. Use [airside equipment](../arcus-airside/SKILL.md) for flight line fixtures and placement inventory. Pair an overhead trace with permitted eye-level views. Record each object's footprint, facing, support and evidence ID. Separate fixed equipment from parked vehicles and other transient objects. Ask for a missing reverse view if it changes the layout. Retain documented empty areas.
 
 ## Build the connections
 
@@ -18,6 +18,8 @@ Choose a short route visible in dated evidence, such as road to gate to parking 
 Return an overhead coverage view and a ground-level pass through the route. Look in both directions for fences crossing entrances, signs facing away, missing mesh backs, floating fixtures and repeated objects hiding markings. List unresolved locations and the view needed to settle each.
 
 ## Lighting pass
+
+Use the [night lighting workflow](../arcus-lighting/SKILL.md) to anchor each head and verify the exported emitter against its lens. Include wall fixtures, soffits and pole arms.
 
 Match photographed fixtures to positions in the project. Compare the project’s lighting records and the native airport layer with the authored housings, lenses, emissive materials and active light sources. A visible housing can already have a native source. For duplicate PAPI or edge lights, identify which layer draws each group before changing it.
 

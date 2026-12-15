@@ -4,7 +4,7 @@ Arcus is a shared library for scenery work. Use the [README](README.md) for scop
 
 ## Start with the developer’s focus
 
-Take the requested subject, change and deliverable as the scope. “Investigate the tower roof” can end with a photo comparison. “Fix the apron joint” can start from an existing ground build. “Send the compiled ZIP” goes straight to the verified package. Use the workflows below independently or combine them in any order.
+The developer selects the extent, disciplines and output. Carry the requested work through that extent. For airport-wide work, use the [production guide](docs/production.md) to inventory the field and surroundings, divide the work and reconcile missing assets. For a discipline such as architecture or night lighting, cover that discipline across the requested area. Use a trial asset to check an approach, then apply it to the rest of the scope.
 
 Read the airport’s own instructions and the few files that establish the current revision. Confirm that the scene, photos or build actually correspond to the request. A dated project note can be several exports behind. If a decision is missing, ask the smallest question that could change the result and proceed with independent work.
 
@@ -14,12 +14,14 @@ Open the linked SKILL.md for the requested job, even if the client hasn't discov
 
 | Request | Skill | Result to carry forward |
 | --- | --- | --- |
-| Find photos, plans, permissions or missing angles | [arcus-references](.agents/skills/arcus-references/SKILL.md) | Dated views, evidence IDs and gaps |
+| Research photos, Street View, Google Earth, plans and permissions | [arcus-references](.agents/skills/arcus-references/SKILL.md) | Dated views, evidence IDs and gaps |
 | Align imagery, establish scale or check heights | [arcus-survey](.agents/skills/arcus-survey/SKILL.md) | Local frame, controls and uncertainty |
-| Reconstruct a terminal, tower, hangar or façade | [arcus-architecture](.agents/skills/arcus-architecture/SKILL.md) | Editable shell, elevations and matched views |
+| Model buildings in Blender and verify roof levels, elevations and entrances | [arcus-architecture](.agents/skills/arcus-architecture/SKILL.md) | Editable shell, elevations and matched views |
 | Trace ground polygons, repairs, paint or wear | [arcus-ground](.agents/skills/arcus-ground/SKILL.md) | Layered paving and comparison with the survey |
 | Choose mesh vs texture, make a sign, finish a surface | [arcus-materials](.agents/skills/arcus-materials/SKILL.md) | Scaled maps, artwork and material checks |
-| Place fences, paths, lights, landscaping or apron equipment | [arcus-site](.agents/skills/arcus-site/SKILL.md) | Placed details and contact checks |
+| Build landside areas, perimeter, roads, landscaping and shoreline | [arcus-site](.agents/skills/arcus-site/SKILL.md) | Placed details and contact checks |
+| Place taxiway and runway lights, PAPIs, VORs, windsocks, signs and equipment | [arcus-airside](.agents/skills/arcus-airside/SKILL.md) | Placement inventory by system and coverage gaps |
+| Align building and pole emitters, aim lights and verify night views | [arcus-lighting](.agents/skills/arcus-lighting/SKILL.md) | Per-head positions, aim errors, duplicates and matched views |
 | Compare a revision, render or compress shots | [arcus-review](.agents/skills/arcus-review/SKILL.md) | Matched views and remaining defects |
 | Prepare atlases, export, diagnose missing assets or verify a package | [arcus-delivery](.agents/skills/arcus-delivery/SKILL.md) | Evidence of what reached each stage |
 | Clear trees, suppress default scenery or diagnose duplicates | [arcus-exclusions](.agents/skills/arcus-exclusions/SKILL.md) | Targeted mask and inside/outside checks |
@@ -29,11 +31,9 @@ Open the linked SKILL.md for the requested job, even if the client hasn't discov
 
 For a single session, make the smallest useful comparison and carry the fix through to the requested output. For work split across agents or chats, give each the same baseline, site origin, revision and evidence IDs. Pass just the relevant files, editable area and intended comparison. Use a separate output folder, scene copy, collection or branch per writer. One session integrates shared files.
 
-For example, let a building session own the hangar doors, a ground session own the apron and a research session collect the missing return view. Share the door endpoints, sill height and pavement elevation. If either side changes that interface, flag it for integration. One writer brings the collections together, checks the threshold in profile and updates the saved scene. One session controls the active simulator project during a build.
+Share the survey and coverage map. Architecture supplies entrances, grade ties and fixture anchors. Ground supplies surface boundaries and heights. Airside and site teams supply placement IDs. Lighting checks each head against the assembled and exported geometry. Coordinate a single writer for the integrated scene and active simulator package. For performance work compare the [same route and conditions](docs/production.md#performance-and-delivery) before and after.
 
-A fresh session should be able to resume from a short note like this.
-
-> East hangar, revision 12. Door widths match photos H3 and H7. New shell in build/r12/hangar.blend, collection East. Kept the sill fixed. Check the apron tie-in from camera east-entry after merging the paving layer. Last mounted build is still revision 11.
+In a handoff, identify the source revision, changed files, area covered, shared positions or IDs, unresolved gaps and last visually confirmed build. Keep project-specific decisions in the airport folder.
 
 ## Iterate on the reported defect
 

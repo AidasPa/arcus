@@ -16,6 +16,21 @@ See [portable setup](setup.md), [survey checks](toolbox.md#survey-and-views) and
 
 Follow the [imagery guide](imagery.md) first. Viewing access alone does not establish permission for tracing, automated analysis, model derivation or texture projection.
 
+## Verify building heights
+
+Work through every building and distinct roof section in scope. Keep a plan with footprint IDs and a section through each change in height. Mark the ground reference, finished floor, eaves, parapets, ridge and equipment separately.
+
+1. **Check the inputs.** Use a survey, dimensioned elevation, classified LiDAR or an aligned surface model (DSM) and terrain model (DTM). Record dates, horizontal and vertical datums, units and resolution. A bare-earth raster alone cannot supply roof heights. Resolve feet versus metres and datum offsets before subtracting elevations.
+2. **Establish local grade.** Sample paved or bare ground around the structure, removing parked objects, curbs and vegetation. For a slope fit a local ground plane and inspect a section across each entrance. Keep the slab elevation separate from adjacent terrain. Where ground data under a building are interpolated, check them against the perimeter.
+3. **Fit the roof.** Sample inside each roof plane away from mixed edge pixels. Remove vents, trees and antennas. Use a robust median for a flat section and fit separate planes for pitched roofs. Evaluate eave height at the eave line and ridge height at the peak. Retain sample count, spread, outliers and unsupported edges. Compare the roof outline separately from the wall footprint.
+4. **Convert once.** Above-ground height at a point is roof elevation minus local grade at that same position. In a scene with absolute elevations relative to an origin, subtract the scene datum from both. In a flat authoring scene store grade separately and apply it once during placement.
+5. **Check actual geometry.** Cast vertical rays down onto the evaluated model at the survey samples. Compare the modeled roof with the observed elevation in a common frame. Report signed median error, 90th percentile absolute error, missing hits and the worst locations per section. Inspect a colour overlay. A common bias suggests a datum or origin error. A wedge suggests incorrect slope. A line of misses can mean an overhang, an open terrace or a footprint error.
+6. **Cross-check independently.** Compare a withheld elevation, photo or known length. Inspect the integrated scene at the door threshold and ramp. If only photographs are available, rectify a flat face against a verified scale on that plane, give a range and label depth and roof heights provisional. Ask for a section or survey if the uncertainty affects the result.
+
+For example, a roof at 12.40 m and adjacent grade at 3.60 m give 8.80 m above grade. With a floor 0.15 m above grade the roof is 8.65 m above the floor. Placing an 8.80 m shell on the raised floor would count the step twice.
+
+At CYPK the building survey recorded local ground medians from 2.14 to 5.41 m while the working plane was flat. Check each structure against its own grade. Choose tolerances from source accuracy and the required visual fit. A low roof error provides no evidence for a hidden façade.
+
 ## Build and review
 
 1. Select references from the airport project’s catalog. Record each supported dimension in the existing asset notes with its value in metres, uncertainty, evidence IDs such as `commons-123`, and basis (measured, inferred or invented). Store image landmarks in pixels against an identified image size and orientation. Keep guesses explicit.

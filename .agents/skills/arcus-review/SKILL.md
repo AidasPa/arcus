@@ -5,6 +5,8 @@ description: Review airport scenery changes, reproduce saved Blender cameras, ma
 
 ## Preserve the comparison
 
+Match the views to the requested scope. For an airport review cover arrivals, runway exits, taxi routes, aprons, airside and landside elevations and surroundings. Use [lighting checks](../arcus-lighting/SKILL.md) for day and night pairs and [repeatable routes](../../../docs/production.md#performance-and-delivery) for performance comparisons.
+
 1. Find the approved camera list and last accepted revision in the airport project. Record names, order, transforms, lens, framing, render size, light, exposure and colour transform. Treat incoming screenshots as defect references. Keep new angles in a separate list unless the user changes the approved set.
 2. For a new set, include context, a normal operating viewpoint and a close detail. Pick views that reveal the actual feature, such as an oblique showing both sides of a repair. For presentation, vary subjects and viewpoints while keeping the subject readable. Keep diagnostic overlays separate.
 3. Render from a reopened copy of the saved scene. Check packed images or relative links and enabled collections. For batch scripts run Blender with `--background --factory-startup --disable-autoexec --python-exit-code 1` before `--python`. Write to a new revision folder. For material revisions reproduce the entire approved set.

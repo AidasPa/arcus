@@ -2,6 +2,24 @@
 
 Research checked 13 December 2026. For façades, prioritize **real directional photographs** over a rotated view of a textured mesh. For dimensions, pair a footprint with surveyed heights or roof returns from LiDAR. For ground materials, seek close, evenly lit photos with a scale reference. Each source solves a different problem.
 
+## Computer use with Google Maps and Google Earth
+
+Start from a list of questions and a dated site plan. Use the browser to find coverage and source links. Keep a separate set of photos, plans and survey data cleared for modeling. Read the [Google imagery guidelines](https://about.google/brand-resource-center/products-and-services/geo-guidelines/) and [Earth terms](https://www.google.com/help/terms_maps-earth/) for the intended use. Street View restricts screenshots, digitizing and application-based extraction. Google Earth output cannot be used to reconstruct 3D models. Keep viewer-only sources as links for human review. When a computer-use harness sends screen captures to a model, use it for public search results, share links and permitted sources, leaving restricted imagery in the human viewer.
+
+### Find coverage in Street View
+
+1. Search [Google Maps](https://maps.google.com/) for the airport, tenants, former names and public access roads. Confirm the municipality. Work around the perimeter and include service entrances, adjacent industrial streets and the opposite sides of public roads. Maintain a short list of streets already checked.
+2. In the [Street View viewer](https://support.google.com/maps/answer/3093484?co=GENIE.Platform%3DDesktop&hl=en), drag Pegman to coverage on a road or a panorama point. Follow the road arrows in both directions. Turn toward the subject and check the approaches to each corner. A viewpoint further down the road may clear a fence or parked vehicle.
+3. Use **See more dates** where available to find coverage near the project year. Check the capture date again after changing position. Use Share to copy the public link and reopen it to check the destination. Keep a link, date and the question for the reviewer. Mark airside gaps explicitly.
+4. Find independently usable views through the operator, architects, planning files, historic galleries, flying clubs and owner photographs. Ask for a specific missing angle, such as a view from the apron showing the end wall and door tracks. Run camera matching and measurements on the permitted set.
+
+### Explore the site in Earth
+
+1. Search [Google Earth](https://earth.google.com/web/) for the site. Begin north-up in 2D, with the approaches, public roads and surrounding terrain in view. Use the compass to recover orientation after rotating.
+2. Where 3D is available, tilt and orbit for orientation. Return to 2D for dates. Google's [imagery notes](https://support.google.com/earth/answer/6327779?hl=en) explain why a 3D view can combine several dates.
+3. Use [historical imagery](https://support.google.com/earth/answer/148094?hl=en) where available to look for coverage around the target year. Resolve conflicting construction dates with permits, independently dated photos or municipal survey releases. Keep different construction periods separate.
+4. Return the viewer links alongside the independent sources that support geometry and texture decisions. If coverage is unavailable, look for municipal obliques, public LiDAR and photographer originals. Keep researching the remaining area.
+
 ## What happened to Bing Bird’s Eye?
 
 **Try [Vexcel Viewer](https://vexceldata.com/platform/viewer/) first.** A [Microsoft employee identified Vexcel as the supplier](https://learn.microsoft.com/en-us/answers/questions/2101402/when-will-azure-maps-support-bing-birds-eye-view). Its viewer offers four compass views and a timeline, with a 30-day evaluation for selected areas in the US, Spain, UK and Australia. Check the site location, date and viewing directions before buying access. The exact historical Bing frames may be missing.

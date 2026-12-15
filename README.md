@@ -4,56 +4,55 @@
 
 ## why arcus
 
-arcus gives your agents a shared set of skills, prompts and tools for building flight simulator scenery. we put it together while developing cypk so each new session could pick up the techniques that worked, from matching a roof to survey data to finding out why a texture disappeared in msfs.
+arcus is a collection of skills, prompts and tools for building flight simulator scenery with agents. it grew out of the pitt meadows airport experiment. the same survey that sets the height of a hangar also tells you where its doors should meet the apron. arcus helps agents carry those decisions from the first blender model through to the scenery you fly in msfs.
 
-you decide how much of the airport to work on. one agent can spend a session getting the doors of a hangar right while another works on the apron outside. they share the survey and the height of the doorstep. each can finish its part independently.
+you choose the scope. build an entire airport, split the work by area, or give a session a discipline like architecture, pavement or lighting across the whole field.
+
+## getting started
+
+keep arcus beside your airport project. open the airport in your agent harness and give it access to both folders. the harness runs the agent and connects it to your browser, files, blender or simulator. arcus gives it the scenery instructions to use with those tools.
+
+if your harness discovers skills, you can call them by name, like `$arcus-architecture` or `$arcus-lighting`. otherwise, start with the [file-based prompt](docs/prompts.md). the [python helpers](docs/toolbox.md) are optional.
+
+## scenery workflows
+
+**research and survey** — choose the date you want to represent. gather your own photos, plans, aerial imagery and height data. use [google maps street view and google earth](docs/imagery.md#computer-use-with-google-maps-and-google-earth) to explore coverage and find missing angles. align the survey in local metres and check it against landmarks across the field.
+
+**architectural modeling** — inventory the buildings and block out their footprints, roof levels and setbacks in blender. [check heights](docs/modeling.md#verify-building-heights) against local ground and measured roof points. match the silhouettes to photos, then build the openings, stairs, glazing, cladding, entrances and rooftop equipment. check the airside and landside elevations separately.
+
+**ground polygons and markings** — trace the runways, taxiways, aprons, helipads, repairs and roads. [preserve the survey colours](docs/paving.md), add real-scale aggregate and place joints where materials meet. trace markings, wear, rubber, oil and sealant as editable layers.
+
+**airside equipment** — [map and model the fixtures](docs/prompts.md#airside-equipment) along every route in scope. include taxiway and runway lights, papis, approach lights, signs, markers, windsocks, vors, weather stations, tie-downs, fuel facilities and ground equipment where present. check placement, facing and visibility from both directions.
+
+**materials and site detail** — [build textures](docs/materials.md) at real scale. model the depth of a sign and bake its printed face. connect fences, gates, paths, curbs, parking, drainage, terrain, vegetation and shoreline features to the buildings and pavement.
+
+**night lighting** — [attach each emitter to its lamp](docs/prompts.md#night-lighting). check wall fixtures, canopy lights and every head on each pole against the exported model. compare day and night views in msfs for misplaced lights, duplicate sources and light leaking through walls.
+
+**msfs integration** — export the models, materials and placements. check [vegetation and stock scenery exclusions](docs/prompts.md#remove-unwanted-trees), parking, starts and taxi routes. [hot reload the package](docs/prompts.md#hot-reload-one-change) and confirm which revision is visible in the sim.
+
+**optimization and delivery** — [fly the same approach and taxi route](docs/production.md#performance-and-delivery) before and after each optimization. compare frame times, texture memory, distant silhouettes and night lighting. check the compiled textures and package contents before sharing a community build.
+
+## the iteration loop
+
+1. agree on the area, target date and what you want back. save the starting scene and useful camera angles.
+2. build from the available evidence. keep track of what was measured, what was estimated and which areas still need references.
+3. compare the result against the survey and photos. inspect the exported model and the same views in the sim when those are part of the job.
+4. fix the first place the result diverges. repeat the comparison, keep the better revision and record what still needs work.
+
+## prompting
+
+give the agent the scope, what it may change, what you want to keep and how you want to review the result.
+
+> read the agent instructions in the arcus folder. build the airport for the year covered by my survey. check my references first and ask about missing views. divide the work across architecture, pavement, equipment and lighting. keep a shared coverage map and show me what is built, what is estimated and what is missing.
+
+> focus this session on modeling all buildings. verify roof and eave heights against the lidar, compare each elevation with dated photos and deliver an editable blender scene with matched views. leave the pavement unchanged.
+
+> audit night lighting across the current build. compare every exported emitter with its fixture, fix the misplaced ones and show the same views by day and at night. include the change in frame time.
+
+use the [prompt library](docs/prompts.md) for more starting points. the [production guide](docs/production.md) covers how to divide work between sessions and bring it back together. the [cypk field notes](docs/pilot-lessons.md) cover problems we ran into along the way.
 
 ## recommended environment
 
 for a project the size of cypk, i recommend **codex with gpt-6.3-astra on the x100 plan**. i used around **60% of my weekly usage limit** across the whole experiment.
 
 [![codex checking the cypk pavement bake and transfer to shadow pc, with a close-up of the runway paint](docs/images/cypk-codex.png)](docs/images/cypk-codex.png)
-
-*partway through the build, the meter still showed 60% left. click the screenshot to see the full session view.*
-
-## how to start
-
-keep arcus beside your airport project. open the airport in your agent harness and give it access to both folders. try this first.
-
-> read the agent instructions in the arcus folder. focus on the hangar facing the fuel pumps. compare its doors with the photos we already have. ask me for any missing angle that would change your answer. show me the mismatches before editing anything.
-
-## how harnesses work
-
-the harness is the app or command line where you run the agent. it supplies the model, file access and any connected tools. arcus supplies the instructions. your airport folder holds the work and the decisions that need to survive a new chat.
-
-if your harness lists skills, select one like `$arcus-ground`. otherwise, use the [starter prompt](docs/prompts.md) to point it at the skill files directly. reading them needs no installation. for hands-on work, give the session the tools it needs, such as blender for a model or access to the running sim for a live check. the [python helpers](docs/toolbox.md) automate repeatable jobs.
-
-## workflows
-
-| focus | skills to combine | useful result |
-| --- | --- | --- |
-| [research](docs/prompts.md#research-an-existing-building) | references + survey | dated views, scale and the gaps in coverage |
-| [one building](docs/prompts.md#match-the-architecture) | architecture + materials | a shell matched to photos, then a finished façade |
-| [one junction](docs/prompts.md#fix-a-paved-junction) | ground + review | surveyed colour, sharp aggregate and visible repair edges |
-| [site details](docs/prompts.md#walk-the-site) | site + materials | a gate, signs, lights and paths that meet the ground |
-| [trees in a clearing](docs/prompts.md#remove-unwanted-trees) | exclusions + msfs | a clear interior with the nearby treeline intact |
-| [a simulator change](docs/prompts.md#hot-reload-one-change) | delivery + msfs | a checked build and a comparison from the same viewpoint |
-
-## the iteration loop
-
-1. **pick a comparison.** save the current view and name the feature that looks wrong.
-2. **change one thing.** for flat asphalt, compare the survey colour and stone detail separately.
-3. **look again.** repeat the view at the same scale and light. check the fix from the cockpit too if that is where it matters.
-4. **keep or revise.** save the version you prefer. leave the next session a file path, the decision and the remaining question.
-
-## prompting
-
-give the agent **a subject, what it can change, what to preserve and what to bring back**. here is how to split one apron between sessions.
-
-> building session — fix the hangar door spacing using the airside photos. keep the footprint fixed. save a separate building collection and send the sill height and two matched views.
-
-> ground session — trace the repair in front of that hangar. keep the survey colours and existing paint. save a separate pavement layer and show both ends of the joint.
-
-> integration session — bring both revisions into a copy of the scene. check the sill against the apron from ground level. hot reload the change in msfs and tell me which revision you actually saw.
-
-run those sessions separately or give the split to a harness that supports multiple agents. use [more prompts](docs/prompts.md) to adapt the work or [the cypk field notes](docs/pilot-lessons.md) to see why these checks matter.
