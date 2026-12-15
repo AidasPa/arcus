@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Environment setup"
+  short_description: "Install and check the scenery development tools"
+  default_prompt: "Use $arcus-setup to install missing scenery tools, configure the integrations and verify the requested workflow."

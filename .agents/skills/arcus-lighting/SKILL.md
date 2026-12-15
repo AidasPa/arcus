@@ -5,7 +5,7 @@ description: Build and audit day and night lighting in Blender and MSFS. Use for
 
 ## Match lights to fixtures
 
-Work across the requested extent. Inventory wall packs, door and canopy lights, lit windows and signs, poles, apron floods, beacons, obstruction lights and [airside systems](../arcus-airside/SKILL.md). Check daylight photos for mounts and night evidence for which lamps operate, where they aim and what remains dark.
+Work across the requested extent. Inventory wall packs, door and canopy lights, lit windows and signs, poles, apron floods, beacons, obstruction lights and [airside systems](../arcus-airside/SKILL.md). For runway systems, first verify the [published configuration for each end](../arcus-airside/SKILL.md#identify-the-system-at-each-runway-end). Check daylight photos for mounts and night evidence for which lamps operate, where they aim and what remains dark.
 
 Give each fixture and each head a stable ID. Match the physical housing, luminous lens, light cast onto nearby surfaces and native simulator source separately. Record intentionally unlit housings and emissive-only surfaces. For native systems check the [MSFS light objects](https://docs.flightsimulator.com/msfs2024/retail/devmode/editors/scenery-editor/objects/light-objects/) and [light rows](https://docs.flightsimulator.com/msfs2024/retail/devmode/editors/scenery-editor/objects/lightrow-objects/) already in the airport. Assign a single owner for each intended effect.
 
@@ -22,6 +22,6 @@ Give each fixture and each head a stable ID. Match the physical housing, luminou
 - Read the actual exported nodes and placements back into the survey frame. Compare the emitted centre against the intended lens plus documented offset. Record horizontal and vertical error, angular difference and unmatched, duplicate or orphan IDs. Use tolerances justified by lens size and source precision. Review every outlier. Include a rotated building, a twin head and a cell boundary when present.
 - A common displacement suggests a parent or cell transform. An error that rotates with a building suggests a local pivot or axis. A vertical error that changes with terrain suggests duplicated elevation or a wrong grade reference. If only distant lights move, compare LOD anchors and bounds.
 - Repeat the same cameras in daylight, dusk and darkness after [building and mounting](../arcus-msfs/SKILL.md). Check lamps against housings from two directions. Inspect spill on pavement and walls, glare, colour, switching, duplicate native emitters and distance transitions. Verify both runway approaches and taxi directions where applicable.
-- Tune intensity, spread and range after alignment. Compare frame time on the same night route. Use emissive materials for distant visible faces when they require no local spill. Preserve the verified placement of every retained source.
+- Tune intensity, spread and range after alignment. Use emissive materials for distant visible faces when they require no local spill. Preserve the verified placement of every retained source.
 
 Deliver the fixture-to-emitter comparison, unresolved IDs and matched views. State which checks ran in Blender, on the export and in the mounted simulator. Daytime geometry alone leaves night lighting unverified.

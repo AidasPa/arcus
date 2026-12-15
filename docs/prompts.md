@@ -6,13 +6,17 @@ Start in the airport folder. If your agent cannot discover skills in another fol
 
 Set the project, area, disciplines and output in your own words. Replace the examples below with your scope. Combine them, run them in separate sessions or ask the harness to divide the work.
 
+## Set up the environment
+
+> Use $arcus-setup to prepare this machine for scenery production. Detect existing tools, install missing dependencies, connect Blender LTS, the exporter and the target MSFS SDK, and run a small export and build check. Use the existing Windows build host if available. Tell me which steps you actually verified.
+
 ## Airport production
 
-> Read the [production guide](production.md). Build the airport for the date of the project survey. Inventory the field and its surroundings from our evidence. Divide the work by discipline, keep a coverage map and integrate the results into an editable scene. Deliver the requested simulator build with day and night comparisons, performance measurements and outstanding gaps.
+> Read the [production guide](production.md). Build the airport for the date of the project survey. Inventory the field and its surroundings from our evidence. Divide the work by discipline, keep a coverage map and integrate the results into an editable scene. Deliver the requested simulator build with day and night comparisons, an asset cost summary and outstanding gaps.
 
 ## Reference research
 
-> Use $arcus-references to research the airport. Start with my survey, plans and photos. Ask for useful missing views. Use the [computer-use workflow](imagery.md#computer-use-with-google-maps-and-google-earth) for Google Maps, Street View and Google Earth coverage. Check the public approaches, perimeter and earlier capture dates. Find independent dated sources for the roofs, airside elevations and ground equipment. Distinguish links for review from material we can model and texture from.
+> Use $arcus-references to research the airport. Start with my survey, plans and photos. Ask for useful missing views. Use the [computer-use workflow](imagery.md#computer-use-with-google-maps-and-google-earth) for Google Maps, Street View and Google Earth coverage. Ask whether I have a restricted key for a live [3D reference viewer](imagery.md#live-3d-reference) or a licensed model we can import. Check the public approaches, perimeter and earlier capture dates. Find independent dated sources for the roofs, airside elevations and ground equipment. Distinguish links for review from material we can model and texture from.
 
 ## Survey and building heights
 
@@ -24,23 +28,23 @@ Set the project, area, disciplines and output in your own words. Replace the exa
 
 ## Ground polygons and markings
 
-> Use $arcus-ground for the paved areas in scope. Keep cleaned survey colours and wear. Build directionally mapped pavement, physical transitions and independently editable markings. Check intersections, parking, helipads, tie-downs, shoulders and surface edges. Show the same areas overhead, at taxi height and close up.
+> Use $arcus-ground for the paved areas in scope. Research airport-specific JetPhotos images and timestamped taxi, rollout and apron footage first. Match each surface to its real close-up appearance at 1:1 scale. Keep cleaned survey colours and wear. Build directionally mapped pavement, physical transitions and independently editable markings. Check intersections, parking, helipads, tie-downs, shoulders and surface edges. Show the same areas overhead, at taxi height and close up.
 
 ## Airside equipment
 
 See the [placement and coverage workflow](../.agents/skills/arcus-airside/SKILL.md) for checks by equipment family.
 
-> Use $arcus-airside to reconcile the field with the diagrams and dated references. Cover taxiway and runway lights, approach systems, PAPIs, windsocks, VORs and other navigation aids, weather equipment, markers, signs, stands and fuel areas. Match each confirmed installation to the scene and exported placements. Check both runway directions, outlying equipment, facing, grade and distant visibility. Return the missing and duplicate IDs.
+> Use $arcus-airside to reconcile the field with the diagrams and dated references. Verify the exact approach lighting and visual slope aids for each runway end from dated publications and images. Cover taxiway and runway lights, approach systems, PAPIs, windsocks, VORs and other navigation aids, weather equipment, markers, signs, stands and fuel areas. Match each confirmed installation to the scene and exported placements. Check both runway directions, outlying equipment, facing, grade and distant visibility. Return the missing and duplicate IDs.
 
 ## Night lighting
 
 See the [lighting workflow](../.agents/skills/arcus-lighting/SKILL.md) for attachment points, export transforms and emitter checks.
 
-> Use $arcus-lighting across the project. Check every wall light, canopy fixture, pole head, apron flood and airfield system. Compare each exported light position and aim against its own lens. Correct displaced sources, check for duplicate native systems and test the same routes in daylight and darkness. Show before and after views, unresolved IDs and frame times.
+> Use $arcus-lighting across the project. Check every wall light, canopy fixture, pole head, apron flood and airfield system. Compare each exported light position and aim against its own lens. Correct displaced sources, check for duplicate native systems and compare the same cameras in daylight and darkness. Show before and after views and unresolved IDs.
 
 ## Performance
 
-> Use $arcus-delivery to compare the current and proposed builds along the same approach, taxi and apron route. Identify the most expensive assets and measure the impact of changes to instancing, texture sizes, LODs and lighting. Check for lost detail, pop-in and shifted light sources. Report frame times, package size and the revision actually tested.
+> Use $arcus-delivery to compare both builds offline. Rank heavy meshes, duplicate textures, material batches and light counts. Optimize the largest contributors, preserve silhouettes and lamp positions, then show the asset and size changes. Use any profiler captures I supplied. Leave the aircraft parked.
 
 ## Finish a material or sign
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "Arcus · Airside equipment"
   short_description: "Model airfield fixtures, signs and navigation aids"
-  default_prompt: "Use $arcus-airside to inventory the airside equipment and verify placement, facing and visibility across the requested area."
+  default_prompt: "Use $arcus-airside to verify published systems per runway end and match the equipment to dated views and placements."

@@ -20,6 +20,26 @@ Start from a list of questions and a dated site plan. Use the browser to find co
 3. Use [historical imagery](https://support.google.com/earth/answer/148094?hl=en) where available to look for coverage around the target year. Resolve conflicting construction dates with permits, independently dated photos or municipal survey releases. Keep different construction periods separate.
 4. Return the viewer links alongside the independent sources that support geometry and texture decisions. If coverage is unavailable, look for municipal obliques, public LiDAR and photographer originals. Keep researching the remaining area.
 
+## Live 3D reference
+
+When area context would help, check the project's existing viewer and ask once alongside the photo request. “Do you have a Google Maps Platform project with Map Tiles API enabled, or would you like help obtaining a restricted key for a live 3D view? Do you also have a local mesh or survey licensed for Blender import?” Continue the browser and independent photo research while waiting.
+
+- **Live viewer.** For a requested integration, follow [Google's setup](https://developers.google.com/maps/documentation/tile/get-api-key) in the developer's chosen project. Confirm billing authorization and quota before paid use. Restrict the key to the API and viewer origin. Have the owner supply it through local configuration. Keep keys and signed request URLs out of chat, logs, project files and Git.
+- **Detail.** Use a compatible [Photorealistic 3D Tiles viewer](https://developers.google.com/maps/documentation/tile/3d-tiles) with visible Google and provider credits. Open the airport at the project's coordinates alongside Earth. Zoom into the relevant area, allow visible tiles to refine, then inspect several oblique angles. Aim for the finest available level of detail in view. Record coverage gaps and useful camera positions. Detail varies by place and won't establish a survey date or measured height.
+- **Editable import.** Under the [standard tile policies](https://developers.google.com/maps/documentation/tile/policies), keep Google tiles in the live viewer. Avoid bulk downloads, mesh extraction, tracing, baking and automated analysis. For Blender, obtain an independently licensed city mesh, photogrammetry or LiDAR. Select the highest useful source LOD for the area, retain the original transform, convert to the project's local metres and import into a separate reference collection excluded from export. Check scale, vertical datum and control points against the survey. Use a viewport proxy if needed. Without a key or 3D coverage, continue with Earth links and permitted sources.
+
+## Airport photography and video
+
+For pavement and installed equipment, search even when the aerial survey looks complete. Use the airport's codes, local name, runway designators, tenant names and target year. Try these queries with the actual identifiers and repeat in the local language.
+
+| Search | Inspect |
+| --- | --- |
+| `site:jetphotos.com "<airport>" "<icao>"` and the [JetPhotos](https://www.jetphotos.com/) location results | Foreground below parked aircraft, wheel shadows, paint edges, tie-downs, inset lights, repaired joints and the background behind the aircraft. Check the photo location and date taken. |
+| `"<icao>" taxi apron walkaround` and `"<airport>" ramp tour` | Slow turns, stops and ground-level passes that show seams, aggregate, stains, drains, surface changes, light housings and sign faces. |
+| `"<icao>" "<runway>" landing rollout` and `"<airport>" "<runway>" final approach night` | Follow the view from outside the fence through the threshold to the exit. Cross-check the runway end, approach array, slope lights, pavement transitions and wheel tracks with daytime views. |
+
+Watch relevant portions of accessible videos. Use an establishing view to locate the close detail, then note both timestamps. Reject mirrored or mislabelled footage, heavy compression and views too blurry to resolve the feature. Separate wet, shadowed or freshly resurfaced pavement from dry older surfaces. Confirm position with at least two identifiable features such as an exit sign and a hangar corner. Record the evidence ID, link or photo ID, photographer, capture date or uncertainty, location, facing, timecode, visible detail and permitted use. Treat a public link as a reference only unless you have rights for further use. Use permitted imagery for comparisons and licensed material sources for texture maps. If access fails, check operator or flying club archives and request the missing angle from the developer.
+
 ## What happened to Bing Bird’s Eye?
 
 **Try [Vexcel Viewer](https://vexceldata.com/platform/viewer/) first.** A [Microsoft employee identified Vexcel as the supplier](https://learn.microsoft.com/en-us/answers/questions/2101402/when-will-azure-maps-support-bing-birds-eye-view). Its viewer offers four compass views and a timeline, with a 30-day evaluation for selected areas in the US, Spain, UK and Australia. Check the site location, date and viewing directions before buying access. The exact historical Bing frames may be missing.

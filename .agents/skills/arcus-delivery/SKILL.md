@@ -21,8 +21,8 @@ Report the highest verified stage for each affected asset, the first mismatch, s
 
 ## Distance and package size
 
-Use the [performance comparison](../../../docs/production.md#performance-and-delivery) to measure the change on the same flight path. Check [airside placements](../arcus-airside/SKILL.md) and [light anchors](../arcus-lighting/SKILL.md) after regrouping objects or simplifying geometry.
+Use the [performance comparison](../../../docs/production.md#performance-and-delivery) to compare asset costs offline. Use stationary views only for requested live measurements. Check [airside placements](../arcus-airside/SKILL.md) and [light anchors](../arcus-lighting/SKILL.md) after regrouping objects or simplifying geometry.
 
-- Walk the same route out and back. Identify the first distance or screen size where a visible part vanishes. Compare the exported model definition, placement, bounds and actual geometry at each LOD. Check a distant windsock, tower cab, fence and small lights individually when relevant. Keep their origins stable. Check both sides of thin geometry.
+- Compare fixed views on either side of each LOD switch. Identify the first distance or screen size where a visible part vanishes. Compare the exported model definition, placement, bounds and actual geometry at each LOD. Check a distant windsock, tower cab, fence and small lights individually when relevant. Keep their origins stable. Check both sides of thin geometry.
 - Group the largest files by material and use. Share measured repeat maps, instance matching fixtures and deduplicate identical assets before reducing detail. Preserve different normals, UVs, emission, lettering and finishes. Give high resolution to intersecting paved areas and thin decals. Compare a representative reduced turf page at distance before changing all the pages.
 - Recheck the same compiled view and log the size, file count and visible change. Keep compressed download, installed footprint and runtime performance as separate observations.

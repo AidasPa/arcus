@@ -3,7 +3,7 @@ name: arcus-ground
 description: Build and repair surveyed ground polygons for runways, taxiways, aprons and roads. Use for blurry or flat asphalt, visible tile squares, pavement seams, painted markings, rubber, dust and cracks.
 ---
 
-Read the [paving recipe](../../../docs/paving.md). Start with a registered crop that spans both sides of the problem, the cleaned reference, traced layers and approved cameras. Ask for a close ground photo if the finish or joint type is ambiguous. Keep the original survey untouched.
+First use [reference research](../arcus-references/SKILL.md) to find **this airport's** JetPhotos images and timestamped taxi, rollout and apron footage. Do this even with a complete orthophoto. Match each surface and transition to a location and date. Follow the [1:1 close-up workflow](../../../docs/paving.md#match-the-real-surface-up-close) to establish physical scale and ground-level appearance. Ask for specific remaining gaps. Keep the original survey untouched.
 
 ## Build by physical feature
 
@@ -28,4 +28,4 @@ Read the [paving recipe](../../../docs/paving.md). Start with a registered crop 
 | Squares or soft repeats | Follow the same world point across a tile cut. Check gutters, UV origin, mip levels and any duplicate underlying imagery. |
 | Paint disappears at a low angle | Compare the colour pass with the lit pass. Check gloss, surface overlap and worn alpha before changing paint colour. |
 
-Return an overhead trace comparison, a pixel check outside the seam mask and [matched views](../arcus-review/SKILL.md) at detail, taxi and wider distances. Check the full approved set for material revisions. Report which lines and finishes remain estimates.
+Return the evidence IDs, timecodes and matched close-up comparisons by finish, an overhead trace comparison, a pixel check outside the seam mask and [matched views](../arcus-review/SKILL.md) at detail, taxi and wider distances. Check the full approved set for material revisions. Report which lines and finishes remain estimates.

@@ -2,6 +2,15 @@
 
 The cleaned survey owns the **site colour**. The repeat supplies **aggregate, surface relief and roughness**. Paving geometry sets the direction of each pour. Joints, sealant and paint have explicit paths or masks. This is the approach retained in the CYPK 0.5.6 working copy.
 
+## Match the real surface up close
+
+**Aim for a 1:1 match to the actual airport at ground level.** Start with [local photographs and video](imagery.md#airport-photography-and-video) before picking a scan or tuning the shader. The aerial survey fixes where the patch belongs. A close photograph can show whether the line between two pours is a fine saw cut, a wide sealed joint or just a change in colour.
+
+1. Group the traced pavement by actual finish, age and repair history. Find a located JetPhotos photo or timecoded ground view for each distinct surface and transition. Record the patch ID, source, orientation and which features are resolved. Search for dry daylight and grazing views of the same area. Where the texture is unresolved, request a close photograph with a scale and flag the fallback as an estimate.
+2. Match a known measured feature on the **same plane**, such as a surveyed paint stripe or cover. Rectify perspective using measured controls before using pixel ratios. A 150 mm stripe spanning 75 pixels in a rectified reference implies 2 mm per pixel there. A 4-pixel chip then spans about 8 mm. This example assumes a measured stripe. Never assume a standard stripe width or measure distant stones from compressed frames.
+3. Match stone size distribution, exposed binder, grooves, repair edges, sealant width, paint thickness and chipping where visible. Set the scan repeat in metres. Check that a metre in the survey spans a metre on the exported mesh. Preserve local colour and the location of every witnessed repair. Inspect the base, detail and lit result separately to catch uniform grey, grain, exaggerated relief or a soft aerial layer showing through.
+4. Reproduce the source angle, field of view, scale and comparable light in a separate diagnostic camera. Compare the permitted reference and render side by side at native resolution. Check the same joints and wear from taxi height and overhead, then repeat on the compiled surface where available. Keep the approved cameras intact. Record unresolved areas and measured differences. A crisp render alone cannot substantiate an exact match.
+
 ## Build one review area
 
 Run these from the airport project with Arcus in a sibling directory. The example uses a local 8 × 8 m frame, a patch, a hole, two joints and one painted line. For a quick test with an invented flat survey, run the first command. Substitute a reviewed 8-bit RGB PNG and its registration for site work.

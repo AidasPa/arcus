@@ -11,6 +11,13 @@ Compare dated airport diagrams and project records with permitted aerial views, 
 
 Keep a row per placement or a run with explicit members. Record ID, system, source, local position, grade, facing, variant, parent, model, native simulator counterpart and confidence. Distinguish confirmed absence from an unobserved location. A total count cannot detect a duplicate at one end and a missing fixture at the other.
 
+## Identify the system at each runway end
+
+1. Look up the airport in the national aviation authority's publication for the target date. Where available, read the AIP aerodrome entry [AD 2.14 and 2.15](https://www.icao.int/airnavigation/information-management/Documents/Specimen%20AIP.pdf#page=190) or the local equivalent. Check airport lighting plans, approach charts and dated construction notices. Record the actual publication, effective date and page. The specimen explains the fields only.
+2. Make a row for each end. Include runway ID at that date, threshold location and displacement, exact published approach system designation, extent, bars, flashers, threshold and end lighting, and separate visual slope aid type, side, count and angle where documented. Preserve the original designations. Never mirror the other end or infer an installation from runway category or a simulator default.
+3. Cross-check [airport photos and timecoded approach footage](../../../docs/imagery.md#airport-photography-and-video) from daylight and darkness against plans. Verify housings, array limits, gaps and supports individually. Resolve conflicts by effective date, runway renumbering and construction history. Keep unresolved details explicit. For other objects, use the same process to identify the local equipment variant and distinguish active, removed and obscured installations.
+4. Map confirmed systems to the correct primary or secondary end in the [MSFS runway properties](https://docs.flightsimulator.com/msfs2024/retail/devmode/editors/scenery-editor/objects/runway-objects/). Document any approximation. Compare native lights and custom fixtures from saved approach and reverse views. Check alignment, duplicates and changes to displaced thresholds after export.
+
 ## Model each confirmed family
 
 | Family | Build and verify |
