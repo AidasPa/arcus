@@ -8,15 +8,23 @@ arcus gives coding agents the skills to build flight simulator scenery. it grew 
 
 ## getting started
 
-keep arcus beside your airport project. open the airport in codex or your preferred agent harness and give it access to both folders. the harness connects the agent to your tools. arcus supplies the scenery workflows.
+1. open a terminal in the folder where you keep your projects. if you don't have arcus yet, run `git clone https://github.com/aidaspa/arcus.git`.
+2. stay in that parent folder and launch `codex --yolo` or open the same folder in your preferred agent harness.
+3. paste the prompt below. replace `cypk` with your airport code and `msfs 2024` with your target simulator.
 
-if you're starting from scratch, use [$arcus-setup](docs/prompts.md#set-up-the-environment) to have the agent install and check the tools you need.
+```text
+read the readme and agent instructions in ./arcus. use the skills there to help me build cypk for msfs 2024.
+
+create ./cypk beside ./arcus and work from there. if the folder already exists, check what's there first. keep all scenery files in ./cypk and leave ./arcus unchanged.
+
+use the arcus setup skill to install and verify the tools i need. ask me what references i have, which year to recreate and what i want to tackle first. then get started and show me a first pass.
+```
+
+for later sessions, open the scenery folder directly. tell the agent to read the instructions in `../arcus` and pick up from your [last handoff](docs/prompts.md#resume-in-another-session).
 
 ## prompting
 
 tell the agent what you want built, what to leave alone and what you want to see. you can give it the whole airport or split the work across sessions.
-
-> read the agent instructions in the arcus folder. build this airport for msfs using my survey and photos. ask me for missing references and show me a first pass before detailing it.
 
 > focus on the hangars along the north apron. keep the pavement as it is. show me how the rooflines compare with my photos.
 
@@ -30,6 +38,6 @@ review the first pass against your references. point out what looks off and ask 
 
 ## recommended environment
 
-for a project the size of cypk, i recommend **codex with gpt-6.3-astra on the x100 plan**. i run `codex --yolo` on my main machine for faster iteration. the whole experiment used around **60% of my weekly usage limit**.
+for a project the size of cypk, i recommend **codex with gpt-6.3-astra on the x100 plan**. the whole experiment used around **60% of my weekly usage limit**.
 
 [![codex checking the cypk pavement bake and transfer to shadow pc, with a close-up of the runway paint](docs/images/cypk-codex.png)](docs/images/cypk-codex.png)

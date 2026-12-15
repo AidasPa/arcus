@@ -1,6 +1,6 @@
 # Scenery prompts
 
-Start in the airport folder. If your agent cannot discover skills in another folder, include this line with your request.
+For a new airport, start in the folder containing Arcus and use the [first session prompt](../README.md#getting-started) to create the scenery folder. For an existing project, start in the airport folder. If your agent cannot discover skills in another folder, include this line with your request.
 
 > Read ../arcus/AGENTS.md and open the skill file it links for my task. Keep the work in this airport project.
 
