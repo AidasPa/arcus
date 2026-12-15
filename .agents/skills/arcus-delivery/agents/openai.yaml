@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Simulator delivery"
+  short_description: "Check UVs, exports, packages and simulator results"
+  default_prompt: "Use $arcus-delivery to trace the requested assets through export and verify what reached the simulator."

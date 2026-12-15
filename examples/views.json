@@ -1,0 +1,7 @@
+{
+  "pixels":[960,640], "samples":8, "sun_ray":[1,-0.25,-0.58],
+  "views":[
+    {"name":"Repair overview","target_m":[0,0],"width_m":6,"azimuth_deg":0,"off_nadir_deg":28,"lens_mm":50},
+    {"name":"Sealed edge","target_m":[-1.75,0],"width_m":2.6,"azimuth_deg":35,"off_nadir_deg":53,"lens_mm":52}
+  ]
+}

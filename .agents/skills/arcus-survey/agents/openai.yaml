@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Site survey"
+  short_description: "Align imagery, measurements and local coordinates"
+  default_prompt: "Use $arcus-survey to check the site registration against independent controls."

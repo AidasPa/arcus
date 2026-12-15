@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Site details"
+  short_description: "Place fences, lights, vegetation and apron details"
+  default_prompt: "Use $arcus-site to check the route from the gate to the apron for missing objects and gaps."

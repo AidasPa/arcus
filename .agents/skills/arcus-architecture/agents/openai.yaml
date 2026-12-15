@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Architecture"
+  short_description: "Match buildings to plans and directional photos"
+  default_prompt: "Use $arcus-architecture to block out the building and verify the roof and each visible elevation."

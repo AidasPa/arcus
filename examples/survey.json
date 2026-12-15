@@ -1,0 +1,16 @@
+{
+  "epoch": "2025-06", "crs": "synthetic projected grid in metres",
+  "origin_m": [500000, 5000000], "outer_nw_m": [499999, 5000010],
+  "metres_per_pixel": 0.1,
+  "points": [
+    {"id": "corner", "pixel": [12, 22], "control_m": [0.25, 7.75], "evidence": "plate-01"},
+    {"id": "door", "pixel": [141, 22], "control_m": [13.2, 7.75], "evidence": "plate-01"},
+    {"id": "ramp", "pixel": [30, 87], "evidence": "plate-01"}
+  ],
+  "buildings": [
+    {"id": "shed", "facings": ["N", "E", "S", "W"], "views": [
+      {"facing": "W", "status": "observed", "evidence": "photo-05"},
+      {"facing": "N", "status": "partial", "evidence": "photo-03"}
+    ]}
+  ]
+}

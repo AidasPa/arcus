@@ -1,0 +1,25 @@
+[project]
+name = "arcus"
+version = "0.1.0"
+description = "Local scenery authoring and review tools"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "pydantic>=2.14,<3",
+  "numpy>=2.3,<3",
+  "pillow>=12,<14",
+  "opencv-python-headless>=4.12,<6",
+  "openimageio>=3.1,<4",
+  "materialx>=1.39,<2",
+  "shapely>=2.1,<3",
+  "pyproj>=3.7,<4",
+  "rasterio>=1.5,<2",
+  "pystac-client>=0.9,<1",
+  "laspy[cli,lazrs]>=2.7,<3",
+  "overturemaps>=2.1,<3",
+  "trimesh>=5,<6",
+  "pycolmap>=4.2,<5",
+  "scipy>=1.16,<2",
+]
+
+[tool.uv]
+package = false

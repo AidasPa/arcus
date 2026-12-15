@@ -1,0 +1,20 @@
+name: Portable tools
+on: [push, pull_request]
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.11", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements/portable.txt
+      - run: python arcus.py test --portable
+      - if: runner.os == 'Windows'
+        run: .\arcus.cmd ground --help
+      - if: runner.os != 'Windows'
+        run: ./arcus ground --help

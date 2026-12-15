@@ -1,0 +1,4 @@
+# Ground geometry, surface maps and review JPEGs.
+numpy>=1.26,<3
+Pillow>=10,<14
+shapely>=2.1,<3

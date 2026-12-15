@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Materials and graphics"
+  short_description: "Choose geometry, real-scale textures and decals"
+  default_prompt: "Use $arcus-materials to choose which details to model and bake the flat graphics."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Ground polygons"
+  short_description: "Build surveyed paving, repairs, markings and wear"
+  default_prompt: "Use $arcus-ground to match this junction to the survey and check the material transitions."

@@ -1,0 +1,21 @@
+{
+  "survey": {"evidence":"synthetic-ramp","outer_nw_m":[-4,4],"metres_per_pixel":0.03125},
+  "repeat_m": 2,
+  "courses": [
+    {"id":"apron","evidence":"trace-A","material":"aged","heading_deg":20,
+     "xy":[[-4,-4],[4,-4],[4,4],[-4,4]],"holes":[[[-3,2],[-2,2],[-2,3],[-3,3]]]},
+    {"id":"patch","evidence":"trace-B","material":"fresh","heading_deg":-15,
+     "xy":[[-2,-1],[2,-2],[2.5,0],[-1.5,1]]}
+  ],
+  "patches": [
+    {"id":"expected-repair","xy":[[-2,-1],[2,-2],[2.5,0],[-1.5,1]]}
+  ],
+  "joints": [
+    {"id":"edge","evidence":"trace-B","between":["apron","patch"],"width_m":0.06,"strength":0.5},
+    {"id":"seal","evidence":"trace-C","xy":[[-4,-1.5],[-3,-1.7],[-2.8,-1.6],[-2,-1]],"width_m":0.08,"strength":0.7}
+  ],
+  "decals":[
+    {"id":"stripe","evidence":"trace-D","material":"paint","rgba":[0.85,0.47,0.03,0.92],
+     "xy":[[-4,-0.08],[4,-0.08],[4,0.08],[-4,0.08]]}
+  ]
+}

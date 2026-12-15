@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Visual review"
+  short_description: "Compare revisions from the saved camera set"
+  default_prompt: "Use $arcus-review to compare this revision with the approved views and report regressions."

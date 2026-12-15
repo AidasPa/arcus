@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Reference research"
+  short_description: "Find dated views and identify missing evidence"
+  default_prompt: "Use $arcus-references to find dated views of the requested building and ask for missing angles."

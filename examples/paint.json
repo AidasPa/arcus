@@ -1,0 +1,9 @@
+{
+  "fresh_rgb": [240,240,240],
+  "groups": [
+    {"id": "dash-01", "evidence": "plate-01", "paint_rgb": [170,171,172], "pavement_rgb": [71,71,72],
+     "profile": [[0,[71,71,72]],[0.1,[170,171,172]],[2.9,[169,171,172]],[3,[69,71,72]]]},
+    {"id": "dash-02", "evidence": "plate-01", "visible": false},
+    {"id": "bar", "evidence": "plate-01", "paint_rgb": [240,240,240], "pavement_rgb": [70,71,72]}
+  ]
+}
