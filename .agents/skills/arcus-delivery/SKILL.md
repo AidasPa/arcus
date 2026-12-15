@@ -3,6 +3,10 @@ name: arcus-delivery
 description: Prepare airport scenery for MSFS, unwrap or atlas export copies, check LODs and package contents, or diagnose differences between Blender and the running simulator.
 ---
 
+## Choose the output
+
+For an editable SDK project, return the project XML, package definitions, referenced sources and build notes. For a shareable Community ZIP, locate the requested successful build, verify its package folder, manifest, layout and texture files, then archive that folder and check the ZIP and checksum. Label any difference between the latest source and the packaged revision. Use [live iteration](../arcus-msfs/SKILL.md) for an active DevMode session.
+
 ## Follow one asset end to end
 
 Identify the target, project revision, build tools and exact package being tested. Start with a distinctive building, an open fence and a marked paved junction if the change spans the whole field. Trace each from its scene object to its exported asset, placement, referenced textures, compiled files and installed view. Find the first stage where the feature differs.
@@ -14,3 +18,9 @@ Identify the target, project revision, build tools and exact package being teste
 5. In the simulator, revisit the same feature close up, from the cockpit and on approach. Inspect both sides of fences, distant disappearance, duplicated stock buildings, underlying pavement, vegetation intrusion, lighting and terrain contact. Verify the active package and any exclusions before expanding their area. Check neighbouring scenery after changes.
 
 Report the highest verified stage for each affected asset, the first mismatch, supporting file or view and outstanding checks. If simulator access is unavailable, state exactly which checks remain. Link any requested deliverable to its tested revision.
+
+## Distance and package size
+
+- Walk the same route out and back. Identify the first distance or screen size where a visible part vanishes. Compare the exported model definition, placement, bounds and actual geometry at each LOD. Check a distant windsock, tower cab, fence and small lights individually when relevant. Keep their origins stable. Check both sides of thin geometry.
+- Group the largest files by material and use. Share measured repeat maps, instance matching fixtures and deduplicate identical assets before reducing detail. Preserve different normals, UVs, emission, lettering and finishes. Give high resolution to intersecting paved areas and thin decals. Compare a representative reduced turf page at distance before changing all the pages.
+- Recheck the same compiled view and log the size, file count and visible change. Keep compressed download, installed footprint and runtime performance as separate observations.

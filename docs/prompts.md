@@ -37,3 +37,27 @@ Use one prompt at a time or combine the parts you need. Replace the subjects and
 ## Check the simulator build
 
 > Use $arcus-delivery to find out why the fence and pavement look different in the simulator. Trace each from the saved scene through the exported materials and compiled package. Report the first mismatch, what you fixed and which checks actually ran in the simulator.
+
+## Remove unwanted trees
+
+> Use $arcus-exclusions around the VOR clearing. Identify which trees come from the sim and which are ours. Check the strip between the fields and preserve our hedges and grass. Show the exclusion outline and verify one point inside and one outside after the reload.
+
+## Hot reload one change
+
+> Use $arcus-msfs on the running simulator. Check which project and package are mounted. Apply the updated placement file for the east hangar. Watch the current build log, then compare the doorway from the same spot. Leave the rest of the flight alone. If the old doorway persists, tell me which file the active project loaded.
+
+## Split a feature between agents
+
+> Use the same saved revision for both agents. Have one match the terminal entrance to the street photos and another trace the curb and sidewalk from the survey. Share the entrance endpoints and elevation. Save separate collections. Bring them together in one scene copy and show me the threshold in profile.
+
+## Resume in another session
+
+> Pick up the previous apron handoff. Check the revision and named views it refers to. Keep the accepted repair shape and change only the tar finish. Compare the original and revised views. Leave the scene path, material name and any unresolved seam in the project notes.
+
+## Check night lighting
+
+> Compare the same approach by day and at dusk. Count the physical light housings, native lights and custom emitters separately. Find the source of the doubled lights and show whether the corrected array stays visible from a distance.
+
+## Prepare a shareable build
+
+> Find the newest successfully compiled package for this project. Check its version, texture coverage, manifest and layout. Give me a Community ZIP of that build and its checksum. Tell me if the editable source is newer. Leave the running simulator alone.

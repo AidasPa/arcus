@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · MSFS live iteration"
+  short_description: "Hot reload changes and verify the mounted revision"
+  default_prompt: "Use $arcus-msfs to check the active project, reload one scenery change and compare the same view."

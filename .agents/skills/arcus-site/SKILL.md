@@ -1,6 +1,6 @@
 ---
 name: arcus-site
-description: Place and check airport surroundings, fences, gates, curbs, paths, lights, tie-downs, fuel areas, vehicles and vegetation. Use when the scenery feels empty, objects float or site connections are wrong.
+description: Place and check airport surroundings, fences, gates, curbs, paths, lights, tie-downs, fuel areas, vehicles and vegetation. Use for night lighting, duplicate approach lights, floating objects and broken site connections.
 ---
 
 ## Follow a real route
@@ -16,3 +16,9 @@ Choose a short route visible in dated evidence, such as road to gate to parking 
 - Trace tree groups, hedges and verge width. Preserve the survey's broad colour changes. Check paths, clearings and the boundary with default simulator vegetation. Avoid a uniform scatter across the site.
 
 Return an overhead coverage view and a ground-level pass through the route. Look in both directions for fences crossing entrances, signs facing away, missing mesh backs, floating fixtures and repeated objects hiding markings. List unresolved locations and the view needed to settle each.
+
+## Lighting pass
+
+Match photographed fixtures to positions in the project. Compare the project’s lighting records and the native airport layer with the authored housings, lenses, emissive materials and active light sources. A visible housing can already have a native source. For duplicate PAPI or edge lights, identify which layer draws each group before changing it.
+
+Check a daylight side view for floating rings, clipped covers, grass through bases and faceted lenses. Repeat the same view at dusk and night. From a distance check alignment, colour, doubled emitters and sudden disappearances. Rebuild only affected light groups and verify them in the [running simulator](../arcus-msfs/SKILL.md) when requested. Use [exclusions](../arcus-exclusions/SKILL.md) for unwanted stock scenery. Report visual checks separately from functional airport data.

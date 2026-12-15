@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcus · Scenery exclusions"
+  short_description: "Trace unwanted vegetation and stock scenery"
+  default_prompt: "Use $arcus-exclusions to find the source of the unwanted trees and verify a targeted exclusion."

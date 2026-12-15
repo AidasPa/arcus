@@ -1,8 +1,26 @@
 # Scenery field guide from the CYPK pilot
 
-Start the next airport with one **complete test area**. Choose a paved junction with paint, a repair, turf and a light. Include an asymmetric building, a gate and a sign. Take this area from the survey through a saved Blender scene, exported assets and a simulator check before covering the whole field. At CYPK a successful building preview concealed missing ground, incorrect headings and lost materials.
+Use the symptom closest to the current task. For a whole-field rollout, a useful trial area is a paved junction with paint, turf, a light and a nearby asymmetric building. At CYPK, a successful building preview concealed missing ground, incorrect headings and lost materials.
 
 The figures below describe the pilot. Choose tolerances, dimensions and budgets for the new site. Keep its evidence, geometry and outputs in a separate project. Arcus needs no airport-specific files.
+
+## Find a problem by symptom
+
+| What you see | First comparison | Where to work |
+| --- | --- | --- |
+| A building fits the map but looks wrong from the apron | Check the capture date, face direction, wall setback and roof overhang. Look in the background of photos of neighbouring aircraft and buildings. | [Reference research](../.agents/skills/arcus-references/SKILL.md) and [architecture](../.agents/skills/arcus-architecture/SKILL.md) |
+| A placement has the right centre but faces the wrong way | Project a doorway and an off-axis corner through export. Check local axes, north reference and rotation sign. | [Survey](../.agents/skills/arcus-survey/SKILL.md) |
+| The entrance, ramp or stand floats | Section the terrain through the contact. Compare the modeled slab thickness, side faces, path and actual grade. At a slipway check the shoreline end and surface material independently. | [Site](../.agents/skills/arcus-site/SKILL.md) |
+| A logo vanishes or a fence looks empty | Inspect the exported image binding, alpha mask, UVs, back face and smaller mip levels. Keep flat symbols in the artwork. | [Materials](../.agents/skills/arcus-materials/SKILL.md) |
+| A marking is doubled or one stand is bare | Inventory every stand, parking symbol, helipad and hold. Check original imagery, native drawing, custom paint and overlaps independently. | [Ground](../.agents/skills/arcus-ground/SKILL.md) |
+| The pavement looks flat, striped or grainy | Compare survey RGB outside joint masks. Toggle detail colour and normals separately. Compare the band spacing to the scan repeat. | [Paving](paving.md) |
+| The review shows different angles or old art | Reopen the saved revision with its linked plates and maps. Compare camera names, settings and input hashes with the accepted set. | [Review](../.agents/skills/arcus-review/SKILL.md) |
+| Trees remain around a clearing | Plot the actual clearing against the exported mask. At CYPK the VOR centre was about 141 m outside the airport exclusion. Check the settled view before enlarging it. | [Exclusions](../.agents/skills/arcus-exclusions/SKILL.md) |
+| Reload shows the old layout | Compare the source and open project paths on the simulator PC. One CYPK placement correction reached the host while the editor still referenced its predecessor. | [Live iteration](../.agents/skills/arcus-msfs/SKILL.md) |
+| Buildings load but all ground detail is missing | Compare compiled texture files with the layout. One build produced both BGLs and omitted all 34 ground textures from the layout. | [Delivery](../.agents/skills/arcus-delivery/SKILL.md) |
+| A windsock or building vanishes on approach | Follow its placement ID to the model, each LOD, bounds, origin and final silhouette. Test the same route in both directions. | [Distance checks](../.agents/skills/arcus-delivery/SKILL.md#distance-and-package-size) |
+| Approach lights appear twice or float | Compare native emitters, modeled housings, day and night renders, and stock placements. | [Lighting](../.agents/skills/arcus-site/SKILL.md#lighting-pass) |
+| The download grows without a visible gain | Compare packed source, compiled ZIP and extracted sizes separately. Identify repeated maps and pages spent on low-detail areas. | [Distance and package size](../.agents/skills/arcus-delivery/SKILL.md#distance-and-package-size) |
 
 ## 1. Establish the survey and coverage
 

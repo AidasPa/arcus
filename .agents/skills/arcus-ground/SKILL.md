@@ -13,6 +13,12 @@ Read the [paving recipe](../../../docs/paving.md). Start with a registered crop 
 4. Trace physical joints at the witnessed width, including visible ends and returns. A construction joint may need only a narrow recess and slight edge wear. Use a separate sealant texture for documented tar. Keep atlas cuts, raster edges and artificial crop boundaries invisible.
 5. Reconstruct paint from measured paths, widths, gaps and endpoints. Count every stand marking, threshold group and helipad symbol. Trace wear from the source and apply opacity once. Keep rubber, oil, dust and crack repairs independently editable. Clip to supporting surfaces and check for duplicate shadows or ghost lines.
 
+## Check a specific area
+
+- **Runway or taxiway** — compare widths and gaps across a straight and a turn. Check dashed starts, short ends, hold bars, arrows and touchdown scuffs. Keep rubber in the observed wheel paths. Look for native paint and automatic wear under the custom layer.
+- **Apron or car park** — trace each bay individually, including accessible symbols, lettering, stand identifiers, tie-downs and service paths. Check edge crossings and line overlaps against the photo. Keep paint clear of raised objects.
+- **Shoulder or grass** — form the union of paving before finding the outer edge. Distinguish internal material joints from the turf transition. Clip grass at concrete, steel covers and fixtures. For stock scenery bleed use [exclusions](../arcus-exclusions/SKILL.md).
+
 ## Diagnose before changing the material
 
 | Symptom | Isolate and inspect |
