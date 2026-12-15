@@ -8,6 +8,14 @@ arcus gives your agents a shared set of skills, prompts and tools for building f
 
 you decide how much of the airport to work on. one agent can spend a session getting the doors of a hangar right while another works on the apron outside. they share the survey and the height of the doorstep. each can finish its part independently.
 
+## recommended environment
+
+for a project the size of cypk, i recommend **codex with gpt-6.3-astra on the x100 plan**. i used around **60% of my weekly usage limit** across the whole experiment.
+
+[![codex checking the cypk pavement bake and transfer to shadow pc, with a close-up of the runway paint](docs/images/cypk-codex.png)](docs/images/cypk-codex.png)
+
+*partway through the build, the meter still showed 60% left. click the screenshot to see the full session view.*
+
 ## how to start
 
 keep arcus beside your airport project. open the airport in your agent harness and give it access to both folders. try this first.
