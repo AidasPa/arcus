@@ -1,3 +1,7 @@
+[![blender render of the control tower and terminal entrance at pitt meadows regional airport](docs/images/cypk-terminal.jpg)](https://www.fsdeveloper.com/forum/threads/experiment-cypk-pitt-meadows-regional-airport.461356/)
+
+[pitt meadows regional airport (cypk) · follow the scenery experiment on fsdeveloper](https://www.fsdeveloper.com/forum/threads/experiment-cypk-pitt-meadows-regional-airport.461356/)
+
 ## why arcus
 
 arcus gives your agents a shared set of skills, prompts and tools for building flight simulator scenery. we put it together while developing cypk so each new session could pick up the techniques that worked, from matching a roof to survey data to finding out why a texture disappeared in msfs.
