@@ -1,5 +1,7 @@
 # Modeling buildings from reference images
 
+For an executable [hangar example](first-scene.md#try-the-workflow-offline), start with the survey plates and compare the measured block with the two finished camera views.
+
 **Make dimensions and camera matches the editable inputs.** For a hangar, a measured footprint, a roof profile and a list of openings are more useful than a dense mesh inferred from one photo. Codex can propose edits to those inputs, regenerate the shell in Blender and compare the result with independent views. An artist can keep hand-modeled details through every rebuild.
 
 See [portable setup](setup.md), [survey checks](toolbox.md#survey-and-views) and [pilot observations](pilot-lessons.md).

@@ -22,6 +22,8 @@ use the arcus setup skill to install and verify the tools i need. ask me what re
 
 for later sessions, open the scenery folder directly. tell the agent to read the instructions in `../arcus` and pick up from your [last handoff](docs/prompts.md#resume-in-another-session).
 
+want to see how it works first? the [offline walkthrough](docs/first-scene.md) turns two aerial images and a small lidar survey into an editable blender scene, then builds a hangar and renders it from two angles.
+
 ## prompting
 
 tell the agent what you want built, what to leave alone and what you want to see. you can give it the whole airport or split the work across sessions.

@@ -13,6 +13,8 @@ Draw a quick plan with a fixed corner, axes and named elevations. For each wall,
 
 ## Match the large shapes first
 
+Use the [worked hangar](../../../docs/first-scene.md#from-a-footprint-to-a-finished-shape) for a concrete example of local coordinates, roof sections, recessed bays, threshold slopes and saved cameras. Source the actual dimensions from this airport.
+
 1. Work on a copy. Keep the artist's work separate from a replaceable generated collection. Use one stable local origin and editable inputs for footprint, roof levels, overhangs and openings.
 2. Match each photo independently. Fit verticals and receding roof or pavement lines, then use surveyed corners and a known length to solve framing and scale. Rectify one planar wall at a time. Set back a recessed door using a return view. Reserve a landmark or second view for checking.
 3. Compare a plain shaded shell with the plan, roof silhouette and reference cameras. A mismatch across the whole frame calls for checking the camera and scale. A single projecting corner suggests an annex, setback or overhang. Correct the shell before adding trim.

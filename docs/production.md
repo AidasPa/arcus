@@ -4,6 +4,8 @@ Use the developer's scope and requested deliverable. For â€œmodel the buildingsâ
 
 ## Establish what belongs
 
+For a new airport use the [first scene workflow](first-scene.md) to turn the area of interest into measured guides and editable geometry. Use the existing scene and survey where available.
+
 Read the project's latest accepted scene, evidence index, target date and export record. Confirm the active paths because a newer source can coexist with an older installed package. Build on the existing inventory. When starting from scratch, give features and areas stable names that carry through the survey, scene and export.
 
 Use an overhead coverage map and an exception list. Mark each feature as observed, inferred, unknown or confirmed absent. Track what is modeled, exported and seen in the simulator separately. An area with no photographs remains a gap. Ask for missing references that would resolve a decision while continuing the rest of the scope.

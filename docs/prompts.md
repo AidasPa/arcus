@@ -10,6 +10,14 @@ Set the project, area, disciplines and output in your own words. Replace the exa
 
 > Use $arcus-setup to prepare this machine for scenery production. Detect existing tools, install missing dependencies, connect Blender LTS, the exporter and the target MSFS SDK, and run a small export and build check. Use the existing Windows build host if available. Tell me which steps you actually verified.
 
+## From imagery to Blender
+
+> Use $arcus-scene to build the airport in Blender from our survey and photos. Check what we already have and ask for missing views that affect the design. Join and tile the aerials, show me the alignment against known landmarks, then use terrain and roof measurements to develop the buildings. Keep the editable scene and give me matching ground-level and overhead views. Flag any estimated heights.
+
+> Run the [offline example](first-scene.md#try-the-workflow-offline) in a separate sample folder. Show me how the tile edges line up and how the block becomes a hangar. Leave my airport files alone.
+
+> Check the SDK export against our material list. Find models that lost UVs or image bindings, including models with some textured parts and a flat main surface. Tell me where the first mismatch occurs before rebuilding.
+
 ## Airport production
 
 > Read the [production guide](production.md). Build the airport for the date of the project survey. Inventory the field and its surroundings from our evidence. Divide the work by discipline, keep a coverage map and integrate the results into an editable scene. Deliver the requested simulator build with day and night comparisons, an asset cost summary and outstanding gaps.

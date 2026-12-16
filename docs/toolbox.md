@@ -5,6 +5,7 @@ The skills and [prompts](prompts.md) work on their own. Use a helper when a meas
 | What you want to do | Command | Scripts involved |
 | --- | --- | --- |
 | Index source links and fetch selected Commons previews | [refs](../.agents/skills/arcus-references/SKILL.md#optional-catalog) | `refs.py` |
+| Mosaic imagery, prepare height guides and start a [Blender scene](first-scene.md) | `plates SITE.json OUTPUT`, `scene INDEX.json NEW.blend` | `plates.py`, `scene.py`, `ortho.py` |
 | Check map alignment or find unseen building faces | `survey register`, `survey coverage` | `survey.py` and the separate Blender placement helper `ortho.py` |
 | Plan tiles, build traced polygons and check patch edges | `ground plan`, `ground build`, `ground seams` | `ground.py`, `pavement.py` |
 | Measure paint, prepare scan detail or pack texture maps | `surface paint`, `surface detail`, `surface repeat`, `surface pack` | `surface.py`, `detail.py` |
@@ -71,6 +72,8 @@ python arcus.py tile masters/normal.png
 Inspect lists camera names, render-hidden objects, polygon and smooth-face counts, transforms, material slots and missing images. Check round silhouettes, normals and tangents on reimport. Smooth-face counts alone cannot certify the exported shading. The render uses the saved frame, engine, lighting and resolution. It overrides marker cameras and bypasses the sequencer and compositor. Use a new PNG path. The reports start with `ARCUS_JSON`. Render only trusted working copies.
 
 ## Check delivery
+
+Inspect `review` on the SDK report or `source_review` when supplying `--source`. The checker flags near static models with no standard texture bindings and reports missing UV sets selected by individual maps. A deliberate solid colour can be valid. Compare against the original material list to catch [partial losses](first-scene.md#catch-lost-textures). These checks cover the first static LOD and exclude projected meshes.
 
 ```sh
 python arcus.py package inventory work

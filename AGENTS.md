@@ -19,6 +19,7 @@ Open the linked SKILL.md for the requested job, even if the client hasn't discov
 | Request | Skill | Result to carry forward |
 | --- | --- | --- |
 | Prepare a workstation or connect tools and a build host | [arcus-setup](.agents/skills/arcus-setup/SKILL.md) | Installed tools, working paths and verified integrations |
+| Start from imagery, tile an aerial survey or develop a Blender airport scene | [arcus-scene](.agents/skills/arcus-scene/SKILL.md) | Registered plates, terrain and scan guides, editable massing and a path to detailed models |
 | Research photos, Street View, Google Earth, plans and permissions | [arcus-references](.agents/skills/arcus-references/SKILL.md) | Dated views, evidence IDs and gaps |
 | Align imagery, establish scale or check heights | [arcus-survey](.agents/skills/arcus-survey/SKILL.md) | Local frame, controls and uncertainty |
 | Model buildings in Blender and verify roof levels, elevations and entrances | [arcus-architecture](.agents/skills/arcus-architecture/SKILL.md) | Editable shell, elevations and matched views |

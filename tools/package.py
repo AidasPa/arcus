@@ -112,16 +112,38 @@ def sdk(z, files, definition):
             images.add(resolve(k, image["uri"]))
         if k not in near or near[k] in projected:
             continue
+        has_maps = False
+        has_uv = False
         for p in (p for mesh in doc["meshes"] for p in mesh["primitives"]):
             material = doc["materials"][p["material"]]
             pbr = material.get("pbrMetallicRoughness", {})
             attrs = p["attributes"]
+            has_uv |= any(key.startswith("TEXCOORD_") for key in attrs)
+            for slot in ("baseColorTexture", "metallicRoughnessTexture", "normalTexture",
+                         "emissiveTexture", "occlusionTexture"):
+                binding = pbr.get(slot, material.get(slot))
+                if binding is None:
+                    continue
+                has_maps = True
+                tex = binding["index"]
+                require(0 <= tex < len(doc.get("textures", [])), f"Invalid {slot} index in {k}")
+                image = doc["textures"][tex]["source"]
+                require(0 <= image < len(doc.get("images", [])), f"Invalid {slot} image in {k}")
+                transform = binding.get("extensions", {}).get("KHR_texture_transform", {})
+                uv = "TEXCOORD_" + str(transform.get("texCoord", binding.get("texCoord", 0)))
+                if uv not in attrs:
+                    warnings.append(f"Missing {uv} for {slot} on material {p['material']} in {k}")
             if "normalTexture" in material and not {"NORMAL", "TANGENT", "TEXCOORD_0"} <= attrs.keys():
                 warnings.append(f"Check normal map attributes in {k}")
             detail["near_static_primitives"] += 1
             detail["near_static_pbr"] += all(key in pbr for key in ("baseColorTexture", "metallicRoughnessTexture")) and "normalTexture" in material
             if "baseColorTexture" not in pbr and material.get("alphaMode") == "BLEND":
                 warnings.append(f"Check untextured transparent panel in {k}")
+        # A lost material may leave no image URI for the archive checker to follow.
+        if not has_maps:
+            detail["near_static_untextured"] += 1
+            state = "UVs present" if has_uv else "no UVs"
+            warnings.append(f"No texture bindings ({state}) in {k}. Confirm intentional flat colour")
     textures = {}
     for k in sorted(images):
         if k.endswith(".png"):
@@ -202,7 +224,8 @@ def check(path, source=None):
             require(report[key] == wanted[key], f"Different {key}: {report[key]} vs {wanted[key]}")
         missing = sorted(k for k, size in textures.items() if actual.get(k) != size)
         require(not missing, f"{len(missing)} missing or resized KTX2 textures: {missing[:5]}")
-        report.update(matched_png=len(textures), source_sha256=wanted["sha256"])
+        report.update(matched_png=len(textures), source_sha256=wanted["sha256"],
+                      source_review=wanted["review"])
     return report
 
 

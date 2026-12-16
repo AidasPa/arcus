@@ -20,6 +20,10 @@ Start from a list of questions and a dated site plan. Use the browser to find co
 3. Use [historical imagery](https://support.google.com/earth/answer/148094?hl=en) where available to look for coverage around the target year. Resolve conflicting construction dates with permits, independently dated photos or municipal survey releases. Keep different construction periods separate.
 4. Return the viewer links alongside the independent sources that support geometry and texture decisions. If coverage is unavailable, look for municipal obliques, public LiDAR and photographer originals. Keep researching the remaining area.
 
+## Local orthophotos
+
+For licensed local imagery, follow [survey preparation and tiling](first-scene.md#prepare-the-survey) to select the source tiles, check their georeferencing, align them on a shared grid and load them into Blender.
+
 ## Live 3D reference
 
 When area context would help, check the project's existing viewer and ask once alongside the photo request. “Do you have a Google Maps Platform project with Map Tiles API enabled, or would you like help obtaining a restricted key for a live 3D view? Do you also have a local mesh or survey licensed for Blender import?” Continue the browser and independent photo research while waiting.

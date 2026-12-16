@@ -5,6 +5,8 @@ description: Register orthophotos, site plans, terrain, roof heights and footpri
 
 ## Establish the frame
 
+For a mosaic, elevation guides or a fresh Blender file, use [arcus-scene](../arcus-scene/SKILL.md) and the [tile recipe](../../../docs/first-scene.md#prepare-the-survey).
+
 Read the project's survey notes. Record source IDs, capture dates, projection, units, vertical datum, resolution and the chosen epoch. Separate later works and temporary objects. If a missing measurement matters, use [reference research](../arcus-references/SKILL.md) to request a plan or a known length.
 
 1. Pick a stable site origin. Preserve the source coordinates and forward and inverse transforms. Use local east, north and up in metres in Blender. Record the heading convention and distinguish grid north from true north.

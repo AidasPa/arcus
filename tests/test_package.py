@@ -26,15 +26,20 @@ class PackageTests(unittest.TestCase):
                    if p.name not in ("manifest.json", "layout.json")]
         (self.folder/"layout.json").write_bytes(json.dumps(dict(content=entries)).encode())
 
-    def sdk(self, bad=False):
+    def sdk(self, bad=False, flat=False, uv=0):
         with zipfile.ZipFile(self.source, "w") as z:
             z.writestr("site.xml", '<Project><Packages><Package>PackageDefinitions\\test-airport.xml</Package></Packages></Project>')
             z.writestr("PackageDefinitions/test-airport.xml", '<AssetPackage Version="1.0.0"/>')
             z.writestr("PackageSources/scene.xml", '<FSData><LibraryObject name="A"/></FSData>')
             z.writestr("PackageSources/m/m.xml", '<ModelInfo guid="A"><LODS><LOD ModelFile="m.gltf"/></LODS></ModelInfo>')
             doc = dict(buffers=[dict(byteLength=4,uri="m.bin")], images=[dict(uri="../texture/stone.png")],
-                       meshes=[dict(primitives=[dict(material=0,attributes={})])],
-                       materials=[dict(alphaMode="BLEND", normalTexture=dict(index=0))])
+                       textures=[dict(source=0)],
+                       meshes=[dict(primitives=[dict(material=0,attributes={"TEXCOORD_0":0})])],
+                       materials=[dict(alphaMode="BLEND", normalTexture=dict(index=0, texCoord=uv))])
+            if flat:
+                doc["materials"] = [dict(pbrMetallicRoughness=dict(baseColorFactor=[.3,.2,.1,1]))]
+                doc["meshes"][0]["primitives"][0]["attributes"] = {"POSITION":0, "NORMAL":1}
+                del doc["textures"], doc["images"]
             z.writestr("PackageSources/m/m.gltf", json.dumps(doc))
             z.writestr("PackageSources/m/m.bin", b"1" if bad else b"1234")
             z.writestr("PackageSources/texture/stone.png", b"\x89PNG\r\n\x1a\n"+struct.pack(">I4sII",13,b"IHDR",4,4))
@@ -58,6 +63,18 @@ class PackageTests(unittest.TestCase):
         self.assertEqual(package.inventory(self.root)["latest_by_write_time"]["sdk"]["version"],"1.0.0")
         with self.assertRaises(ValueError):
             package.wrap(self.folder, self.out)
+
+    def test_lost_texture_bindings_survive_archive_comparison(self):
+        self.sdk(flat=True)
+        report = package.check(self.source)
+        self.assertEqual(report["counts"]["near_static_untextured"], 1)
+        self.assertIn("No texture bindings (no UVs) in packagesources/m/m.gltf", report["review"][0])
+        self.assertEqual(package.wrap(self.folder, self.out, self.source)["source_review"], report["review"])
+
+    def test_missing_selected_uv(self):
+        self.sdk(uv=1)
+        self.assertTrue(any("Missing TEXCOORD_1 for normalTexture" in warning
+                            for warning in package.check(self.source)["review"]))
 
     def test_detect_missing_texture_even_with_bgl(self):
         self.sdk()

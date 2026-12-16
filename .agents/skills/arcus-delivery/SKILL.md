@@ -9,6 +9,8 @@ For an editable SDK project, return the project XML, package definitions, refere
 
 ## Follow one asset end to end
 
+Record expected textures and UV sets from the artist scene. Follow [the lost texture check](../../../docs/first-scene.md#catch-lost-textures) on the actual glTF. Inspect `review` or `source_review` for flat models and missing UV sets. An export that silently discarded all bindings can still pass every referenced-file check.
+
 Identify the target, project revision, build tools and exact package being tested. Start with a distinctive building, an open fence and a marked paved junction if the change spans the whole field. Trace each from its scene object to its exported asset, placement, referenced textures, compiled files and installed view. Find the first stage where the feature differs.
 
 1. Work on an export copy. Omit tracing planes, placeholders and evidence. Check transforms, evaluated modifiers, winding, smooth and hard edges, UVs, duplicate surfaces, material assignments and external image paths. Round-trip a corner away from the origin to catch a wrong heading.

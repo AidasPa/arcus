@@ -4,6 +4,8 @@ Run python arcus.py COMMAND from the directory that owns your inputs.
 
   refs                       build a reference catalog
   survey                     register imagery controls or list missing views
+  plates SITE.json OUTPUT    mosaic local georeferenced images into tracing tiles
+  scene INDEX.json NEW.blend create Blender reference planes and building massing
   ground                     plan frames, build paving polygons or check seams
   surface                    prepare scan detail, measure paint, check or pack maps
   preview BUILD VIEWS OUTPUT build a Blender ground scene and render saved views
@@ -110,17 +112,26 @@ def main(argv):
     python = venv_bin(ROOT / ".venv")
     if not python.is_file():
         python = Path(sys.executable)
-    if cmd in ("refs", "survey", "ground", "surface", "package", "proofs"):
+    if cmd in ("refs", "survey", "plates", "ground", "surface", "package", "proofs"):
         return run(python, "-X", "utf8", TOOLS / (cmd + ".py"), *args)
     if cmd == "python":
         return run(python, *args)
     if cmd == "test":
         return checks(python, args)
-    if cmd in ("inspect", "tile", "render", "preview"):
+    if cmd in ("inspect", "tile", "render", "preview", "scene"):
         script = {"inspect": "inspect_blend", "tile": "check_tile", "render": "render_view",
-                  "preview": "preview_ground"}[cmd]
+                  "preview": "preview_ground", "scene": "scene"}[cmd]
         scene = []
-        if cmd == "preview":
+        if cmd == "scene":
+            usage = "Usage: arcus scene INDEX.json NEW.blend"
+            if args in (["--help"], ["-h"]):
+                print(usage)
+                return 0
+            if (len(args) != 2 or not Path(args[0]).is_file() or Path(args[1]).exists()
+                    or Path(args[1]).suffix.lower() != ".blend"):
+                raise ValueError(usage)
+            args = [Path(a).resolve() for a in args]
+        elif cmd == "preview":
             if args in (["--help"], ["-h"]):
                 print("Usage: arcus preview BUILD_DIRECTORY VIEWS.json NEW_OUTPUT_DIRECTORY")
                 return 0

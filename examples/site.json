@@ -1,0 +1,21 @@
+{
+  "epoch": "synthetic",
+  "crs": "EPSG:32610",
+  "datum": "Z=0 at the example apron, local metres",
+  "zero_elevation_m": 100,
+  "terrain": {"file": "ground.tif", "step_m": 5},
+  "lidar": {"file": "returns.las", "classes": [2, 6], "stride": 1},
+  "origin_m": [500000, 5000000],
+  "bounds_m": [499980, 4999985, 500020, 5000015],
+  "metres_per_pixel": 0.1,
+  "tile_px": 256,
+  "sources": [
+    {"id": "west", "file": "west.tif"},
+    {"id": "east", "file": "east.tif"}
+  ],
+  "buildings": [
+    {"id": "hangar", "ring": [[-12,-4],[12,-4],[12,10],[-12,10]],
+     "base_m": 0.15, "height_m": 6, "evidence": ["west","east","example-section"]},
+    {"id": "shed", "ring": [[14,2],[14,5],[18,5],[18,2]], "evidence": ["east"]}
+  ]
+}

@@ -87,3 +87,35 @@ with tempfile.TemporaryDirectory(prefix="arcus paving ") as folder:
     assert len(saved["meshes"]) == 3 and not saved["missing_images"]
     assert all(m["uv_layers"] == ["Survey","Detail"] for m in saved["meshes"])
     print("Passed packed paving scene and named views")
+
+# Assemble a survey from outside the Arcus checkout, then inspect the saved file.
+from importlib.util import find_spec
+if all(find_spec(m) for m in ("rasterio", "laspy", "pyproj")):
+    with tempfile.TemporaryDirectory(prefix="Arcus scene ") as folder:
+        root = Path.cwd()
+        def call(*args):
+            return subprocess.check_output([sys.executable, root/"arcus.py", *args],
+                                           cwd=folder, text=True)
+        call("python", root/"examples/airfield.py", "raw")
+        call("plates", "raw/site.json", "plates")
+        call("scene", "plates/index.json", "first.blend")
+        report = call("inspect", "first.blend")
+        saved = json.loads(next(line[11:] for line in report.splitlines() if line.startswith("ARCUS_JSON ")))
+        meshes = {m["name"]:m for m in saved["meshes"]}
+        assert saved["metres_per_unit"] == 1 and not saved["missing_images"]
+        assert all(m["hidden_in_render"] for m in meshes.values())
+        assert meshes["hangar"]["world_bbox_m"] == [24, 14, 6]
+        assert "shed" not in meshes and "shed outline" in meshes
+        assert meshes["Terrain samples"]["polygons"] == 34
+        assert meshes["LiDAR returns"]["world_bbox_m"] == [20, 7, 1.4]
+        assert sum(m["uv_layers"] == ["Orthophoto"] for m in meshes.values()) == 4
+        print("Passed tiled survey, grade, scan and blockout checks in Blender", saved["blender"])
+        call("blender", "-b", "--factory-startup", "--disable-autoexec", "first.blend",
+             "--python-exit-code", "1", "-P", root/"examples/hangar.py", "--", "detail.blend")
+        report = call("inspect", "detail.blend")
+        detail = json.loads(next(line[11:] for line in report.splitlines() if line.startswith("ARCUS_JSON ")))
+        assert detail["cameras"] == ["Apron eye", "Roof check"]
+        authored = [m for m in detail["meshes"] if not m["hidden_in_render"]]
+        assert sum(m["name"].startswith("Recessed door") for m in authored) == 2
+        assert all(m["materials"] and m["uv_layers"] == ["Metres"] for m in authored)
+        print("Passed worked hangar example and saved cameras")
